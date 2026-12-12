@@ -514,5 +514,3 @@ needs to be answered with evidence rather than a single timestamp diff.
 All 31 commits on `main` were authored and committed by me between
 2026-08-31 and 2026-09-01. None carry a `Co-Authored-By` trailer for an AI
 assistant.
-
-{{HUMAN: say which AI tools, if any, helped with this repo and with what (code, tests, README), and what you checked by hand.}}
